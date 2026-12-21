@@ -1,1 +1,1 @@
-# Data_Analyst_Journey_2027
+# Data_Scientist_Journey_2027
